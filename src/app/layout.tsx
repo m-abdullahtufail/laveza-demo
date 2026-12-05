@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Instrument_Serif, Inter, UnifrakturMaguntia } from 'next/font/google';
+import { Instrument_Serif, Inter } from 'next/font/google';
 import './globals.css';
 import SmoothScroll from '@/components/SmoothScroll';
 
@@ -18,13 +18,6 @@ const instrumentSerif = Instrument_Serif({
   display: 'swap',
 });
 
-const unifraktur = UnifrakturMaguntia({
-  subsets: ['latin'],
-  weight: '400',
-  variable: '--font-unifraktur',
-  display: 'swap',
-});
-
 export const metadata: Metadata = {
   title: 'LAVEZA SPORTS — Crafted for the Ride',
   description: 'Premium technical motorcycle gear, crafted for the ride.',
@@ -40,7 +33,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${instrumentSerif.variable} ${unifraktur.variable}`}
+      className={`${inter.variable} ${instrumentSerif.variable}`}
     >
       <body>
         <SmoothScroll />
